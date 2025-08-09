@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F2F2F2">
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Self Defense - QA"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="32dp"
+        android:textColor="#333333"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/question1TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q1. What are some basic self-defense techniques?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"
+            android:textColor="#1A237E"/>
+
+        <TextView
+            android:id="@+id/answer1TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A1. Basic self-defense techniques include staying aware of your surroundings, using your voice to assert yourself, and learning simple physical moves like palm strikes or knee strikes."
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/question2TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q2. How can I defend myself against an attacker?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"
+            android:textColor="#1A237E"/>
+
+        <TextView
+            android:id="@+id/answer2TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A2. Defending yourself against an attacker involves being aware of potential threats, avoiding dangerous situations, and using self-defense techniques if necessary. It's also important to seek help from authorities when needed."
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/question3TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Q3. What should I do if I'm being followed?"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"
+            android:textColor="#1A237E"/>
+
+        <TextView
+            android:id="@+id/answer3TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A3. If you suspect you're being followed, stay calm and try to find a safe place with people around. Avoid isolated areas and trust your instincts. If necessary, alert someone nearby or contact authorities for help."
+            android:textSize="16sp"
+            android:textColor="#000000"/>
+
+    </LinearLayout>
+
+
+</LinearLayout>
